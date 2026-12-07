@@ -1,4 +1,4 @@
-//paso2
+//paso 2
 #include <stdio.h>
 #include <unistd.h>
 
